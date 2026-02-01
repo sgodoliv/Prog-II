@@ -68,17 +68,17 @@ Voo *leVoo()
     return criaVoo(codVoo, origem, destino, codAero, data, horaSaida, horaChegada, precoVoo);
 }
 
-void imprimeVoo(Voo *voo);
+void imprimeVoo(void*dado);
 
-void desalocaVoo(Voo *voo)
+void desalocaVoo(void*dado)
 {
-    desalocaData(voo->data);
-    free(voo);
+    desalocaData(((Voo*)dado)->data);
+    free(dado);
 }
 
-int comparaCodVoo(Voo *voo, char *codVoo)
+int comparaCodVoo(void*dado, char *codVoo)
 {
-    if (!strcmp(voo->codVoo, codVoo))
+    if (!strcmp(((Voo*)dado)->codVoo, codVoo))
     {
         return 1;
     }

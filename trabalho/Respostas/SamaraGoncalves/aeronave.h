@@ -16,10 +16,10 @@ Aeronave *criaAeronave(char *codAero, char *modelo, int capacidade);
 
 Aeronave *leAeronave();
 
-void imprimeAeronave(Aeronave *aero);
+void imprimeAeronave(void *dado);
 
-void desalocaAeronave(Aeronave *aero);
+void desalocaAeronave(void *dado);
 
-int comparaCodAero(Aeronave *aero, char *codaAero);
+int comparaCodAero(void *dado, char *codaAero);
 
 #endif // _AERONAVE_H_

@@ -67,29 +67,29 @@ Tripulante *leTripulante()
     return criaTripulante(nome, cpf, dataNasc, telefone, genero, cargo, horas, salario);
 }
 
-void *imprimeTripulante(Tripulante *trip)
+void *imprimeTripulante(void *dado)
 {
-    printf("- Nome: %s\n", trip->nome);
-    printf("- CPF: %s\n", trip->cpf);
+    printf("- Nome: %s\n", ((Tripulante*)dado)->nome);
+    printf("- CPF: %s\n", ((Tripulante*)dado)->cpf);
     printf("- Data de Nascimento: ");
-    imprimeData(trip->dataNasc);
-    printf("\n- Telefone: %s\n", trip->telefone);
-    printf("- Genero: %s\n", trip->genero);
-    printf("- Cargo: %s\n", trip->cargo);
-    printf("- Horas Trabalhadas: %d\n", trip->horas);
-    printf("- Salario: %.2f\n", trip->salario);
+    imprimeData(((Tripulante*)dado)->dataNasc);
+    printf("\n- Telefone: %s\n", ((Tripulante*)dado)->telefone);
+    printf("- Genero: %s\n", ((Tripulante*)dado)->genero);
+    printf("- Cargo: %s\n", ((Tripulante*)dado)->cargo);
+    printf("- Horas Trabalhadas: %d\n", ((Tripulante*)dado)->horas);
+    printf("- Salario: %.2f\n", ((Tripulante*)dado)->salario);
     printf("======================\n");
 }
 
-void *desalocaTripulante(Tripulante *trip)
+void *desalocaTripulante(void *dado)
 {
-    desalocaData(trip->dataNasc);
-    free(trip);
+    desalocaData(((Tripulante*)dado)->dataNasc);
+    free(dado);
 }
 
-int comparaCPFTripulante(Tripulante *trip, char *cpf)
+int comparaCPFTripulante(void *dado, char *cpf)
 {
-    if (!strcmp(trip->cpf, cpf))
+    if (!strcmp(((Tripulante*)dado)->cpf, cpf))
     {
         return 1;
     }
@@ -97,7 +97,7 @@ int comparaCPFTripulante(Tripulante *trip, char *cpf)
     return 0;
 }
 
-char *getHorasTripulante(Tripulante *trip)
+char *getHorasTripulante(void *dado)
 {
-    return trip->horas;
+    return ((Tripulante*)dado)->horas;
 }

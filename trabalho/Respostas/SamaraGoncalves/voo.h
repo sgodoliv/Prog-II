@@ -23,10 +23,10 @@ Voo *criaVoo(char *codVoo, char *origem, char *destino, char *codAero, Data *dat
 
 Voo *leVoo();
 
-void imprimeVoo(Voo *voo);
+void imprimeVoo(void *dado);
 
-void desalocaVoo(Voo *voo);
+void desalocaVoo(void *dado);
 
-int comparaCodVoo(Voo *voo, char* codVoo);
+int comparaCodVoo(void *dado, char *codVoo);
 
 #endif // _VOO_H_

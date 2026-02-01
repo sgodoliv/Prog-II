@@ -42,19 +42,19 @@ Aeronave *leAeronave()
     return criaAeronave(codAero, modelo, capacidade);
 }
 
-void imprimeAeronave(Aeronave *aero);
+void imprimeAeronave(void *dado);
 
-void desalocaAeronave(Aeronave *aero)
+void desalocaAeronave(void *dado)
 {
-    free(aero);
+    free(dado);
 }
 
-int comparaCodAero(Aeronave *aero, char *codAero)
+int comparaCodAero(void *dado, char *codAero)
 {
-    if (!strcmp(aero->codAero, codAero))
+    if (!strcmp(((Aeronave *)dado)->codAero, codAero))
     {
         return 1;
     }
-    
+
     return 0;
 }
