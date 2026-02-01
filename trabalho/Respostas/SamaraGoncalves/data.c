@@ -43,7 +43,7 @@ void imprimeData(Data *data)
     printf("%d/%d/%d\n", data->dia, data->mes, data->ano);
 }
 
-void liberaData(Data *data)
+void desalocaData(Data *data)
 {
     free(data);
 }

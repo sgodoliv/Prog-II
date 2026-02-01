@@ -60,27 +60,45 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Removendo o economica.o do professor da pasta Resultados/SamaraGoncalves/economica
  - Copiando o Respostas/SamaraGoncalves/economica.c do aluno para a pasta Resultados/SamaraGoncalves/economica
  - Copiando Arquivos Extras do Aluno:
+ - Copiando Respostas/SamaraGoncalves/aeronave.c para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/aeronave.c para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/data.c para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/data.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/executiva.c para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/executiva.c para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/passageiro.c para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/passageiro.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/prime.c para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/prime.c para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/voo.c para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/voo.c para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/aeronave.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/aeronave.h para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/data.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/data.h para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/executiva.h para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/executiva.h para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/passageiro.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/passageiro.h para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/prime.h para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/prime.h para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/tripulante.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/tripulante.h para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/voo.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/voo.h para Resultados/SamaraGoncalves/completo
  - Arquivos copiados: ok!
 
 COMPILANDO OS ARQUIVOS NA PASTA DE RESULTADO DO ALUNO:
- - Compilação dos arquivos do aluno na pasta main ok!
- - Arquivo de output gerado: Resultados/SamaraGoncalves/main/result_compilation.txt
- - Compilação dos arquivos do aluno na pasta completo ok!
- - Arquivo de output gerado: Resultados/SamaraGoncalves/completo/result_compilation.txt
+ - Erro de compilação! Verifique os arquivos da pasta main.
+ - Erro de compilação! Verifique os arquivos da pasta completo.
  - Compilação dos arquivos do aluno na pasta fila ok!
  - Arquivo de output gerado: Resultados/SamaraGoncalves/fila/result_compilation.txt
  - Compilação dos arquivos do aluno na pasta reserva ok!
  - Arquivo de output gerado: Resultados/SamaraGoncalves/reserva/result_compilation.txt
  - Compilação dos arquivos do aluno na pasta economica ok!
  - Arquivo de output gerado: Resultados/SamaraGoncalves/economica/result_compilation.txt
+ - Arquivos Compilados: Erro!: 2 arquivos com erros de compilacao.
+
  - Arquivos Compilados: ok!
 
 LINKANDO OS ARQUIVOS COMPILADOS:
@@ -355,7 +373,7 @@ RESULTADOS FINAIS
 ----------------------------------------------------------------------------
 Aluno: SamaraGoncalves
  - Arquivos Esperados Corretos: 7 de 7
- - Pastas Compiladas Corretamente: 5 de 5 
+ - Pastas Compiladas Corretamente: 3 de 5 
  - Pastas Linkadas Corretamente: 3 de 5
  - Teste main
  - Resultados corretos: 0 de 10

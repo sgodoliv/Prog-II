@@ -27,4 +27,6 @@ void imprimeVoo(Voo *voo);
 
 void desalocaVoo(Voo *voo);
 
+int comparaCodVoo(Voo *voo, char* codVoo);
+
 #endif // _VOO_H_

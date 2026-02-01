@@ -1,3 +1,10 @@
+aeronave.c: In function ‘leAeronave’:
+aeronave.c:38:11: warning: too many arguments for format [-Wformat-extra-args]
+   38 |     scanf("[^\n]\n", codAero);
+      |           ^~~~~~~~~
+aeronave.c:39:11: warning: too many arguments for format [-Wformat-extra-args]
+   39 |     scanf("[^\n]\n", modelo);
+      |           ^~~~~~~~~
 fila.c: In function ‘processaReservasNaFila’:
 fila.c:87:14: warning: implicit declaration of function ‘strcmp’ [-Wimplicit-function-declaration]
    87 |         if (!strcmp(getStatusReserva(f->reservas[i]), "CONFIRMADA"))
@@ -17,8 +24,65 @@ fila.c:105:9: note: ‘sprintf’ output between 6 and 15 bytes into a destinati
   105 |         sprintf(id, "RES-%d", i + 1);
       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
 main.c: In function ‘processaReserva’:
-main.c:46:1: warning: control reaches end of non-void function [-Wreturn-type]
-   46 | }
+main.c:25:23: error: ‘Passageiro’ undeclared (first use in this function); did you mean ‘listaPassageiros’?
+   25 |     for (i = 0; i < ((Passageiro *)listaPassageiros)->qtdPass; i++)
+      |                       ^~~~~~~~~~
+      |                       listaPassageiros
+main.c:25:23: note: each undeclared identifier is reported only once for each function it appears in
+main.c:25:35: error: expected expression before ‘)’ token
+   25 |     for (i = 0; i < ((Passageiro *)listaPassageiros)->qtdPass; i++)
+      |                                   ^
+main.c:27:13: warning: implicit declaration of function ‘comparaCPFPassageiro’ [-Wimplicit-function-declaration]
+   27 |         if (comparaCPFPassageiro(((Passageiro *)listaPassageiros)->passageiros[i], getCPFSolicitanteReserva(res)))
+      |             ^~~~~~~~~~~~~~~~~~~~
+main.c:27:48: error: expected expression before ‘)’ token
+   27 |         if (comparaCPFPassageiro(((Passageiro *)listaPassageiros)->passageiros[i], getCPFSolicitanteReserva(res)))
+      |                                                ^
+main.c:33:39: error: invalid use of incomplete typedef ‘Voo’
+   33 |     for (i = 0; i < ((Voo *)listaVoos)->qtdVoos; i++)
+      |                                       ^~
+main.c:35:13: warning: implicit declaration of function ‘comparaCodigoVoo’; did you mean ‘comparaCodVoo’? [-Wimplicit-function-declaration]
+   35 |         if (comparaCodigoVoo(((Voo *)listaVoos)->voos[i], getCodigoVooReserva(res)))
+      |             ^~~~~~~~~~~~~~~~
+      |             comparaCodVoo
+main.c:35:48: error: invalid use of incomplete typedef ‘Voo’
+   35 |         if (comparaCodigoVoo(((Voo *)listaVoos)->voos[i], getCodigoVooReserva(res)))
+      |                                                ^~
+main.c: In function ‘main’:
+main.c:129:46: error: ‘listaPassageiros’ undeclared (first use in this function)
+  129 |                 processaReservasNaFila(fila, listaPassageiros, listaVoos);
+      |                                              ^~~~~~~~~~~~~~~~
+main.c:129:64: error: ‘listaVoos’ undeclared (first use in this function)
+  129 |                 processaReservasNaFila(fila, listaPassageiros, listaVoos);
+      |                                                                ^~~~~~~~~
+passageiro.c: In function ‘imprimePassageiro’:
+passageiro.c:64:5: warning: implicit declaration of function ‘setReservasConfirmadasPassageiro’; did you mean ‘QntdReservasConfirmadasPassageiro’? [-Wimplicit-function-declaration]
+   64 |     setReservasConfirmadasPassageiro(passa, fila);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |     QntdReservasConfirmadasPassageiro
+passageiro.c: At top level:
+passageiro.c:97:6: warning: conflicting types for ‘setReservasConfirmadasPassageiro’; have ‘void(Passageiro *, Fila *)’
+   97 | void setReservasConfirmadasPassageiro(Passageiro *passa, Fila *fila)
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+passageiro.c:64:5: note: previous implicit declaration of ‘setReservasConfirmadasPassageiro’ with type ‘void(Passageiro *, Fila *)’
+   64 |     setReservasConfirmadasPassageiro(passa, fila);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+passageiro.c: In function ‘setReservasConfirmadasPassageiro’:
+passageiro.c:103:39: warning: passing argument 1 of ‘comparaCPFPassageiro’ from incompatible pointer type [-Wincompatible-pointer-types]
+  103 |         if (comparaCPFPassageiro(passa->cpf, getCPFSolicitanteReserva(getReservaNaPosicaoFila(fila, i))))
+      |                                  ~~~~~^~~~~
+      |                                       |
+      |                                       char *
+passageiro.c:82:38: note: expected ‘Passageiro *’ but argument is of type ‘char *’
+   82 | int comparaCPFPassageiro(Passageiro *passa, char *cpf)
+      |                          ~~~~~~~~~~~~^~~~~
+passageiro.c: In function ‘imprimePassageiro’:
+passageiro.c:75:1: warning: control reaches end of non-void function [-Wreturn-type]
+   75 | }
+      | ^
+passageiro.c: In function ‘desalocaPassageiro’:
+passageiro.c:80:1: warning: control reaches end of non-void function [-Wreturn-type]
+   80 | }
       | ^
 reserva.c: In function ‘criaReserva’:
 reserva.c:43:5: warning: implicit declaration of function ‘strcpy’ [-Wimplicit-function-declaration]
@@ -47,3 +111,22 @@ reserva.c:142:5: warning: incompatible implicit declaration of built-in function
   142 |     strcpy(d->id, id);
       |     ^~~~~~
 reserva.c:142:5: note: include ‘<string.h>’ or provide a declaration of ‘strcpy’
+voo.c: In function ‘criaVoo’:
+voo.c:37:5: warning: ‘strcpy’ writing 1 or more bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+   37 |     strcpy(voo->origem, origem);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+voo.c:34:18: note: at offset 20 into destination object of size 8 allocated by ‘calloc’
+   34 |     voo = (Voo *)calloc(1, sizeof(voo));
+      |                  ^~~~~~~~~~~~~~~~~~~~~~
+voo.c:38:5: warning: ‘strcpy’ writing 1 or more bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+   38 |     strcpy(voo->destino, destino);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+voo.c:34:18: note: at offset 50 into destination object of size 8 allocated by ‘calloc’
+   34 |     voo = (Voo *)calloc(1, sizeof(voo));
+      |                  ^~~~~~~~~~~~~~~~~~~~~~
+voo.c:39:5: warning: ‘strcpy’ writing 1 or more bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+   39 |     strcpy(voo->codAero, codAero);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+voo.c:34:18: note: at offset 80 into destination object of size 8 allocated by ‘calloc’
+   34 |     voo = (Voo *)calloc(1, sizeof(voo));
+      |                  ^~~~~~~~~~~~~~~~~~~~~~

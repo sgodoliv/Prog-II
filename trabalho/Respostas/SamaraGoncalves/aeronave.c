@@ -48,3 +48,13 @@ void desalocaAeronave(Aeronave *aero)
 {
     free(aero);
 }
+
+int comparaCodAero(Aeronave *aero, char *codAero)
+{
+    if (!strcmp(aero->codAero, codAero))
+    {
+        return 1;
+    }
+    
+    return 0;
+}

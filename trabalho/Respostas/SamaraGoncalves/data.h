@@ -9,7 +9,7 @@ Data *leData();
 
 void imprimeData(Data* data);
 
-void liberaData(Data* data);
+void desalocaData(Data* data);
 
 int retornaDiaMes(Data* data);
 

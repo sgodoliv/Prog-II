@@ -129,7 +129,7 @@ int main()
                 processaReservasNaFila(fila, listaPassageiros, listaVoos);
                 for (i = 0; i < getQntdReservaFila(fila); i++)
                 {
-                    if (!strcmp(getStatusReserva(getReservaNaPosicaoFila(fila, i)), "CONCLUIDA"))
+                    if (!strcmp(getStatusReserva(getReservaNaPosicaoFila(fila, i)), "CONFIRMADA"))
                     {
                         modificaPrecoReserva(listaPassageiros, listaVoos, getReservaNaPosicaoFila(fila, i));
                     }

@@ -72,5 +72,16 @@ void imprimeVoo(Voo *voo);
 
 void desalocaVoo(Voo *voo)
 {
+    desalocaData(voo->data);
     free(voo);
+}
+
+int comparaCodVoo(Voo *voo, char *codVoo)
+{
+    if (!strcmp(voo->codVoo, codVoo))
+    {
+        return 1;
+    }
+
+    return 0;
 }

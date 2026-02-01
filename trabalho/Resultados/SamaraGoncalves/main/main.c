@@ -9,6 +9,8 @@
 #include "economica.h"
 #include "executiva.h"
 #include "prime.h"
+#include "aeronave.h"
+#include "voo.h"
 
 // define's
 #define ACAO 20
@@ -18,33 +20,47 @@
 // funcoes auxiliares
 int processaReserva(void *listaPassageiros, void *listaVoos, Reserva *res)
 {
-    /*
     int i, requisitos = 0;
 
-    for(i = 0; i < ((Passageiro*)listaPassageiros)->qtdPass; i++)
+    for (i = 0; i < ((Passageiro *)listaPassageiros)->qtdPass; i++)
     {
-        if(comparaCPFPassageiro(((Passageiro*)listaPassageiros)->passageiros[i], getCPFSolicitanteReserva(res)))
+        if (comparaCPFPassageiro(((Passageiro *)listaPassageiros)->passageiros[i], getCPFSolicitanteReserva(res)))
         {
             requisitos++;
         }
     }
 
-    for(i = 0; i < ((Voo*)listaVoos)->qtdVoos; i++)
+    for (i = 0; i < ((Voo *)listaVoos)->qtdVoos; i++)
     {
-        if(comparaCodigoVoo(((Voo*)listaVoos)->voos[i], getCodigoVooReserva(res)))
+        if (comparaCodigoVoo(((Voo *)listaVoos)->voos[i], getCodigoVooReserva(res)))
         {
             requisitos++;
         }
     }
 
-    if(requisitos == 2)
+    if (requisitos == 2)
     {
         return 1;
     }
+
     return 0;
-    */
 }
-float calculaPrecoReserva(Reserva *res);
+void modificaPrecoReserva(void *listaPassageiros, void *listaVoos, Reserva *res)
+{
+    float preco = 0;
+
+    if (getTipoReserva(res) == 'E')
+    {
+    }
+    else if (getTipoReserva(res) == 'X')
+    {
+    }
+    else if (getTipoReserva(res) == 'P')
+    {
+    }
+
+    setPrecoReserva(res, preco);
+}
 
 int main()
 {
@@ -110,7 +126,14 @@ int main()
 
             if (!strcmp(acao, "PROCESSA RESERVAS")) // inicia a fila de processamento
             {
-                // processaReservasNaFila(fila, listaPassageiros, listaVoos);
+                processaReservasNaFila(fila, listaPassageiros, listaVoos);
+                for (i = 0; i < getQntdReservaFila(fila); i++)
+                {
+                    if (!strcmp(getStatusReserva(getReservaNaPosicaoFila(fila, i)), "CONFIRMADA"))
+                    {
+                        modificaPrecoReserva(listaPassageiros, listaVoos, getReservaNaPosicaoFila(fila, i));
+                    }
+                }
             }
             else if (!strcmp(acao, "CONSULTA RESERVAS")) // imprime todas as reservas no estado atual do programa
             {
