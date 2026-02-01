@@ -3,7 +3,7 @@
 #include "reserva.h"
 
 #define TAM_CPF 15
-#define TAM_COD 10
+#define TAM_COD 20
 #define TAM_STATUS 15
 /**
  * Estrutura de uma Reserva contendo os parametros comuns entre todos os tipos de Reservas e um tipo genérico.
@@ -159,11 +159,7 @@ char *getCodigoVooReserva(Reserva *r)
  */
 char getTipoReserva(Reserva *r)
 {
-    char tipo;
-
-    tipo = r->getTipo();
-
-    return tipo;
+    return r->getTipo();
 }
 
 /**

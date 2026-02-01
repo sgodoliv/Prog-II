@@ -136,5 +136,9 @@ int getQntdReservasConfirmadasFila(Fila *f)
  */
 Reserva *getReservaNaPosicaoFila(Fila *f, int posicao)
 {
+    if (posicao >= f->qtdRes)
+    {
+        return NULL;
+    }
     return f->reservas[posicao];
 }
