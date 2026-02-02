@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include "fila.h"
 #include "reserva.h"
 
@@ -48,7 +49,7 @@ void insereReservaNaFila(Fila *f, char *cpfPassageiro, char *codigoVoo, void *da
 {
     if (f->qtdRes == f->tamAtual - 1)
     {
-        f->tamAtual = f->tamAtual + 10;
+        f->tamAtual += 10;
         f->reservas = (Reserva **)realloc(f->reservas, f->tamAtual * sizeof(Reserva *));
     }
 
@@ -102,7 +103,7 @@ void imprimeFila(Fila *f)
 
     for (i = 0; i < f->qtdRes; i++)
     {
-        sprintf(id, "RES-%d", i + 1);
+        snprintf(id, TAM_ID, "RES-%d", i + 1);
         setIDReserva(f->reservas[i], id);
         imprimeReserva(f->reservas[i]);
     }

@@ -26,8 +26,8 @@ void *imprimeTripulante(void *dado);
 
 void *desalocaTripulante(void *dado);
 
-int comparaCPFTripulante(void *dado, char *cpf);
+int getHorasTripulante(void *dado);
 
-char *getHorasTripulante(void *dado);
+char *getCPFTripulante(void *dado);
 
 #endif

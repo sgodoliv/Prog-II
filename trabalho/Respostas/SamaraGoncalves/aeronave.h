@@ -20,6 +20,6 @@ void imprimeAeronave(void *dado);
 
 void desalocaAeronave(void *dado);
 
-int comparaCodAero(void *dado, char *codaAero);
+char *getCodAeronave(void *dado);
 
 #endif // _AERONAVE_H_

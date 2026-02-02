@@ -59,29 +59,28 @@ Passageiro *lePassageiro()
     return criaPassageiro(nome, cpf, dataNasc, telefone, genero, fidelidade);
 }
 
-void *imprimePassageiro(Passageiro *passa, Fila *fila)
+void imprimePassageiro(void *dado)
 {
-    setReservasConfirmadasPassageiro(passa, fila);
-
-    printf("- Nome: %s\n", passa->nome);
-    printf("- CPF: %s\n", passa->cpf);
+    printf("- Nome: %s\n", ((Passageiro *)dado)->nome);
+    printf("- CPF: %s\n", ((Passageiro *)dado)->cpf);
     printf("- Data de Nascimento: ");
-    imprimeData(passa->dataNasc);
-    printf("\n- Telefone: %s\n", passa->telefone);
-    printf("- Genero: %s\n", passa->genero);
-    printf("- Classe: %s\n", passa->fidelidade);
-    printf("- Reservas Confirmadas: %d\n", passa->reservasConf);
+    imprimeData(((Passageiro *)dado)->dataNasc);
+    printf("\n- Telefone: %s\n", ((Passageiro *)dado)->telefone);
+    printf("- Genero: %s\n", ((Passageiro *)dado)->genero);
+    printf("- Classe: %s\n", ((Passageiro *)dado)->fidelidade);
+    printf("- Reservas Confirmadas: %d\n", ((Passageiro *)dado)->reservasConf);
     printf("======================\n");
 }
 
-void *desalocaPassageiro(Passageiro *passa)
+void desalocaPassageiro(void *dado)
 {
-    free(passa);
+    desalocaData(((Passageiro *)dado)->dataNasc);
+    free(dado);
 }
 
-int comparaCPFPassageiro(Passageiro *passa, char *cpf)
+int comparaCPFPassageiro(void *dado, char *cpf)
 {
-    if (!strcmp(passa->cpf, cpf))
+    if (!strcmp(((Passageiro *)dado)->cpf, cpf))
     {
         return 1;
     }
@@ -89,23 +88,17 @@ int comparaCPFPassageiro(Passageiro *passa, char *cpf)
     return 0;
 }
 
-char *getFidelidadePassageiro(Passageiro *passa)
+void incrementaReservasConfirmadasPassageiro(void *dado)
 {
-    return passa->fidelidade;
+    ((Passageiro *)dado)->reservasConf++;
 }
 
-void setReservasConfirmadasPassageiro(Passageiro *passa, Fila *fila)
+char *getFidelidadePassageiro(void *dado)
 {
-    int i;
+    return ((Passageiro *)dado)->fidelidade;
+}
 
-    for (i = 0; i < getQntdReservaFila(fila); i++)
-    {
-        if (comparaCPFPassageiro(passa->cpf, getCPFSolicitanteReserva(getReservaNaPosicaoFila(fila, i))))
-        {
-            if (!strcmp(getStatusReserva(getReservaNaPosicaoFila(fila, i)), "CONFIRMADA"))
-            {
-                passa->reservasConf++;
-            }
-        }
-    }
+char *getCPFPassageiro(void *dado)
+{
+    return ((Passageiro *)dado)->cpf;
 }

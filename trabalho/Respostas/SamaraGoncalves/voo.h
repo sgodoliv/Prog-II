@@ -27,6 +27,16 @@ void imprimeVoo(void *dado);
 
 void desalocaVoo(void *dado);
 
-int comparaCodVoo(void *dado, char *codVoo);
+char *getCodVoo(void *dado);
+
+char *getCodAeroVoo(void *dado);
+
+int getHoraSaidaVoo(void *dado);
+
+int getHoraChegadaVoo(void *dado);
+
+Data *getDataVoo(void *dado);
+
+float getPrecoVoo(void *dado);
 
 #endif // _VOO_H_

@@ -1,20 +1,22 @@
 #ifndef _LISTA_H_
 #define _LISTA_H_
 
-#include "ator.h"
-
 typedef struct Lista Lista;
 
-Lista *criaLista();
+typedef void (*func_ptr_imprime)(void *dado);
 
-void insereAtorNaLista(Lista *lista, void *dado, func_ptr_imprime imprime, func_ptr_desaloca desaloca);
+typedef void (*func_ptr_desaloca)(void *dado);
+
+Lista *criaLista(func_ptr_imprime imprime, func_ptr_desaloca desaloca);
+
+void insereDadoNaLista(Lista *lista, void *dado);
 
 void desalocaLista(Lista *lista);
 
 void imprimeLista(Lista *lista);
 
-int getQntdAtoresLista(Lista *f);
+int getQntdDadosLista(Lista *lista);
 
-Lista *getAtorNaPosicaoLista(Lista *lista, int posicao);
+void *getDadoNaPosicaoLista(Lista *lista, int posicao);
 
 #endif // _LISTA_H_

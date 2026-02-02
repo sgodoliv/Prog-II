@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include "reserva.h"
 
 #define TAM_CPF 15
@@ -79,11 +80,9 @@ int processaReserva(void *listaPassageiros, void *listaVoos, Reserva *res)
 {
     if (res->processa(listaPassageiros, listaVoos, res))
     {
-        //setStatusReserva(res, "CONFIRMADA");
         return 1;
     }
 
-    //setStatusReserva(res, "CANCELADA");
     return 0;
 }
 

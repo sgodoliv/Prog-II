@@ -66,18 +66,26 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Copiando Respostas/SamaraGoncalves/data.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/executiva.c para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/executiva.c para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/lista.c para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/lista.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/passageiro.c para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/passageiro.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/prime.c para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/prime.c para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/tripulante.c para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/tripulante.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/voo.c para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/voo.c para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/aeronave.h para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/aeronave.h para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/banco.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/banco.h para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/data.h para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/data.h para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/executiva.h para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/executiva.h para Resultados/SamaraGoncalves/completo
+ - Copiando Respostas/SamaraGoncalves/lista.h para Resultados/SamaraGoncalves/main
+ - Copiando Respostas/SamaraGoncalves/lista.h para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/passageiro.h para Resultados/SamaraGoncalves/main
  - Copiando Respostas/SamaraGoncalves/passageiro.h para Resultados/SamaraGoncalves/completo
  - Copiando Respostas/SamaraGoncalves/prime.h para Resultados/SamaraGoncalves/main

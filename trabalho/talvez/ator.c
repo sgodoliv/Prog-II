@@ -8,9 +8,10 @@ struct Ator
     void *dado;
     func_ptr_imprime imprime;
     func_ptr_desaloca desaloca;
+    func_ptr_getString getString;
 };
 
-Ator *criaAtor(void *dado, func_ptr_imprime imprime, func_ptr_desaloca desaloca)
+Ator *criaAtor(void *dado, func_ptr_imprime imprime, func_ptr_desaloca desaloca, func_ptr_getString getString)
 {
     Ator *ator;
 
@@ -19,6 +20,9 @@ Ator *criaAtor(void *dado, func_ptr_imprime imprime, func_ptr_desaloca desaloca)
     ator->dado = dado;
     ator->imprime = imprime;
     ator->desaloca = desaloca;
+    ator->getString = getString;
+
+    return ator;
 }
 
 void desalocaAtor(Ator *ator)
@@ -30,4 +34,9 @@ void desalocaAtor(Ator *ator)
 void imprimeAtor(Ator *ator)
 {
     ator->imprime(ator->dado);
+}
+
+char *getStringAtor(Ator *ator)
+{
+    return ator->getString(ator->dado);
 }

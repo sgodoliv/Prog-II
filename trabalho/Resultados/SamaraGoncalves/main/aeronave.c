@@ -35,26 +35,21 @@ Aeronave *leAeronave()
     char modelo[TAM_MODELO];
     int capacidade;
 
-    scanf("[^\n]\n", codAero);
-    scanf("[^\n]\n", modelo);
+    scanf("%[^\n]\n", codAero);
+    scanf("%[^\n]\n", modelo);
     scanf("%d\n", &capacidade);
 
     return criaAeronave(codAero, modelo, capacidade);
 }
 
-void imprimeAeronave(Aeronave *aero);
+void imprimeAeronave(void *dado);
 
-void desalocaAeronave(Aeronave *aero)
+void desalocaAeronave(void *dado)
 {
-    free(aero);
+    free(dado);
 }
 
-int comparaCodAero(Aeronave *aero, char *codAero)
+char *getCodAeronave(void *dado)
 {
-    if (!strcmp(aero->codAero, codAero))
-    {
-        return 1;
-    }
-    
-    return 0;
+    return ((Aeronave *)dado)->codAero;
 }

@@ -2,7 +2,6 @@
 #define _TRIPULANTE_H_
 
 #include "data.h"
-#include "fila.h"
 
 #define TAM_NOME 100
 #define TAM_INFO 15
@@ -23,14 +22,12 @@ Tripulante *criaTripulante(char *nome, char *cpf, Data *dataNasc, char *telefone
 
 Tripulante *leTripulante();
 
-void *imprimeTripulante(Tripulante *trip, Fila *fila);
+void *imprimeTripulante(void *dado);
 
-void *desalocaTripulante(Tripulante *trip);
+void *desalocaTripulante(void *dado);
 
-int comparaCPFTripulante(Tripulante *trip, char *cpf);
+int getHorasTripulante(void *dado);
 
-char *getFidelidadeTripulante(Tripulante *trip);
-
-int QntdReservasConfirmadasTripulante(Tripulante *trip, Fila *fila);
+char *getCPFTripulante(void *dado);
 
 #endif

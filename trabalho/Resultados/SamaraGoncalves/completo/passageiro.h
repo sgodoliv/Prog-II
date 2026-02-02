@@ -21,14 +21,14 @@ Passageiro *criaPassageiro(char *nome, char *cpf, Data *dataNasc, char *telefone
 
 Passageiro *lePassageiro();
 
-void *imprimePassageiro(Passageiro *passa, Fila *fila);
+void imprimePassageiro(void *dado);
 
-void *desalocaPassageiro(Passageiro *passa);
+void incrementaReservasConfirmadasPassageiro(void*dado);
 
-int comparaCPFPassageiro(Passageiro *passa, char *cpf);
+void desalocaPassageiro(void *dado);
 
-char *getFidelidadePassageiro(Passageiro *passa);
+char *getFidelidadePassageiro(void *dado);
 
-int QntdReservasConfirmadasPassageiro(Passageiro *passa, Fila *fila);
+char *getCPFPassageiro(void *dado);
 
 #endif

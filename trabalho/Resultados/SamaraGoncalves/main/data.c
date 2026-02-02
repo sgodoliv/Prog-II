@@ -43,7 +43,7 @@ void imprimeData(Data *data)
     printf("%d/%d/%d\n", data->dia, data->mes, data->ano);
 }
 
-void liberaData(Data *data)
+void desalocaData(Data *data)
 {
     free(data);
 }
@@ -158,4 +158,14 @@ int calculaDiferencaAnos(Data *data)
     }
 
     return idade;
+}
+
+int comparaData(Data *data1, Data *data2)
+{
+    if ((data1->dia == data2->dia) && (data1->mes == data2->mes) && (data1->ano == data2->ano))
+    {
+        return 1;
+    }
+
+    return 0;
 }
