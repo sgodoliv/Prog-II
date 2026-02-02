@@ -31,7 +31,7 @@ Voo *criaVoo(char *codVoo, char *origem, char *destino, char *codAero, Data *dat
 {
     Voo *voo;
 
-    voo = (Voo *)calloc(1, sizeof(voo));
+    voo = (Voo *)calloc(1, sizeof(Voo));
 
     strcpy(voo->codVoo, codVoo);
     strcpy(voo->origem, origem);
@@ -68,7 +68,9 @@ Voo *leVoo()
     return criaVoo(codVoo, origem, destino, codAero, data, horaSaida, horaChegada, precoVoo);
 }
 
-void imprimeVoo(void *dado);
+void imprimeVoo(void *dado)
+{
+}
 
 void desalocaVoo(void *dado)
 {

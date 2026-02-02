@@ -65,7 +65,7 @@ void imprimePassageiro(void *dado)
     printf("- CPF: %s\n", ((Passageiro *)dado)->cpf);
     printf("- Data de Nascimento: ");
     imprimeData(((Passageiro *)dado)->dataNasc);
-    printf("\n- Telefone: %s\n", ((Passageiro *)dado)->telefone);
+    printf("- Telefone: %s\n", ((Passageiro *)dado)->telefone);
     printf("- Genero: %s\n", ((Passageiro *)dado)->genero);
     printf("- Classe: %s\n", ((Passageiro *)dado)->fidelidade);
     printf("- Reservas Confirmadas: %d\n", ((Passageiro *)dado)->reservasConf);
@@ -101,4 +101,9 @@ char *getFidelidadePassageiro(void *dado)
 char *getCPFPassageiro(void *dado)
 {
     return ((Passageiro *)dado)->cpf;
+}
+
+int getIdadePassageiro(void *dado)
+{
+    return calculaDiferencaAnos(((Passageiro *)dado)->dataNasc);
 }

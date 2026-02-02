@@ -113,6 +113,7 @@ int main()
     char cpf[TAM_CPF];
     char cod[TAM_COD];
     int i, j, flag, horaChegada1, horaChegada2, horaSaida1, horaSaida2;
+    float somaHoras = 0, somaIdade = 0, mediaHoras, mediaIdade;
 
     // variaveis de interacao
     char opc;
@@ -131,6 +132,7 @@ int main()
     listaPassageiros = criaLista(imprimePassageiro, desalocaPassageiro);
     listaTripulantes = criaLista(imprimeTripulante, desalocaTripulante);
     listaVoos = criaLista(imprimeVoo, desalocaVoo);
+    listaAeronaves = criaLista(imprimeAeronave, desalocaAeronave);
 
     while (1)
     {
@@ -196,12 +198,33 @@ int main()
         {
             Aeronave *aero;
             aero = leAeronave();
-            insereDadoNaLista(listaAeronaves, aero);
+            for (i = 0; i < getQntdDadosLista(listaAeronaves); i++)
+            {
+                if (!strcmp(getCodAeronave(aero), getCodAeronave(getDadoNaPosicaoLista(listaAeronaves, i))))
+                {
+                    flag = 0;
+                }
+            }
+            for (i = 0; i < getQntdDadosLista(listaVoos); i++)
+            {
+                if (!strcmp(getCodAeronave(aero), getCodVoo(getDadoNaPosicaoLista(listaVoos, i))))
+                {
+                    flag = 0;
+                }
+            }
+
+            if (flag)
+            {
+                insereDadoNaLista(listaAeronaves, aero);
+            }
+            else
+            {
+                desalocaAeronave(aero);
+            }
         }
         else if (opc == 'V') // cadastra voo
         {
-            Aeronave *aero;
-            aero = NULL;
+            int requisito = 0;
             Voo *voo;
             voo = leVoo();
 
@@ -209,7 +232,7 @@ int main()
             {
                 if (!strcmp(getCodAeroVoo(voo), getCodAeronave(getDadoNaPosicaoLista(listaAeronaves, i))))
                 {
-                    aero = getDadoNaPosicaoLista(listaAeronaves, i);
+                    requisito = 1;
                 }
 
                 if (!strcmp(getCodVoo(voo), getCodAeronave(getDadoNaPosicaoLista(listaAeronaves, i))))
@@ -218,7 +241,7 @@ int main()
                 }
             }
 
-            if (aero && flag) // se achou uma aeronave com o código certo
+            if (requisito && flag)
             {
                 for (i = 0; i < getQntdDadosLista(listaVoos); i++)
                 {
@@ -244,9 +267,13 @@ int main()
                 }
             }
 
-            if (flag)
+            if (requisito && flag)
             {
                 insereDadoNaLista(listaVoos, voo);
+            }
+            else
+            {
+                desalocaVoo(voo);
             }
         }
         else if (opc == 'R') // solicita reserva
@@ -298,15 +325,27 @@ int main()
             }
             else if (!strcmp(acao, "CONSULTA RESERVAS")) // imprime todas as reservas no estado atual do programa
             {
+                printf("================================\n");
+                printf("===== Consulta Reservas ========\n");
+                printf("================================\n");
                 imprimeFila(fila);
+                printf("================================\n");
             }
             else if (!strcmp(acao, "PASSAGEIROS")) // imprime todos os passageiros na ordem de cadastro
             {
+                printf("================================\n");
+                printf("===== Banco de Passageiros =====\n");
+                printf("================================\n");
                 imprimeLista(listaPassageiros);
+                printf("================================\n");
             }
             else if (!strcmp(acao, "TRIPULANTES")) // imprime todos os tripulantes na ordem de cadastro
             {
+                printf("================================\n");
+                printf("===== Banco de Tripulantes =====\n");
+                printf("================================\n");
                 imprimeLista(listaTripulantes);
+                printf("================================\n");
             }
             else if (!strcmp(acao, "RANKING PASSAGEIROS")) // imprime todos os passageiros na ordem de mais reservas confirmadas (verificar empate)
             {
@@ -314,8 +353,50 @@ int main()
             else if (!strcmp(acao, "RANKING TRIPULANTES")) // imprime todos os tripulantes na ordem de mais horas trabalhadas (verificar empate)
             {
             }
-            else if (!strcmp(acao, "RELATORIOS")) // imprime relatorio
+            else if (!strcmp(acao, "RELATORIO")) // imprime relatorio
             {
+
+                for (i = 0; i < getQntdDadosLista(listaPassageiros); i++)
+                {
+                    somaIdade += getIdadePassageiro(getDadoNaPosicaoLista(listaPassageiros, i));
+                }
+
+                mediaIdade = somaIdade / getQntdDadosLista(listaPassageiros);
+
+                if (mediaIdade - (int)mediaIdade >= 0.5)
+                {
+                    mediaIdade++;
+                }
+
+                for (i = 0; i < getQntdDadosLista(listaTripulantes); i++)
+                {
+                    somaHoras += getHorasTripulante(getDadoNaPosicaoLista(listaTripulantes, i));
+                }
+
+                mediaHoras = somaHoras / getQntdDadosLista(listaTripulantes);
+
+                if (!getQntdDadosLista(listaTripulantes))
+                {
+                    mediaHoras = 0;
+                }
+
+                if (!getQntdDadosLista(listaPassageiros))
+                {
+                    mediaIdade = 0;
+                }
+
+                printf("=============================\n");
+                printf("========= RELATORIO =========\n");
+                printf("=============================\n");
+                printf("- Aeronaves: %d\n", getQntdDadosLista(listaAeronaves));
+                printf("- Voos: %d\n", getQntdDadosLista(listaVoos));
+                printf("- Reservas: %d\n", getQntdReservaFila(fila));
+                printf("- Reservas confirmadas: %d\n", getQntdReservasConfirmadasFila(fila));
+                printf("- Passageiros: %d\n", getQntdDadosLista(listaPassageiros));
+                printf("- Media de idade passageiros: %d\n", (int)mediaIdade);
+                printf("- Tripulantes: %d\n", getQntdDadosLista(listaTripulantes));
+                printf("- Media de horas trabalhadas: %d\n", (int)mediaHoras);
+                printf("=============================\n");
             }
         }
         else if (opc == 'F')

@@ -67,13 +67,13 @@ Tripulante *leTripulante()
     return criaTripulante(nome, cpf, dataNasc, telefone, genero, cargo, horas, salario);
 }
 
-void *imprimeTripulante(void *dado)
+void imprimeTripulante(void *dado)
 {
     printf("- Nome: %s\n", ((Tripulante *)dado)->nome);
     printf("- CPF: %s\n", ((Tripulante *)dado)->cpf);
     printf("- Data de Nascimento: ");
     imprimeData(((Tripulante *)dado)->dataNasc);
-    printf("\n- Telefone: %s\n", ((Tripulante *)dado)->telefone);
+    printf("- Telefone: %s\n", ((Tripulante *)dado)->telefone);
     printf("- Genero: %s\n", ((Tripulante *)dado)->genero);
     printf("- Cargo: %s\n", ((Tripulante *)dado)->cargo);
     printf("- Horas Trabalhadas: %d\n", ((Tripulante *)dado)->horas);
@@ -81,7 +81,7 @@ void *imprimeTripulante(void *dado)
     printf("======================\n");
 }
 
-void *desalocaTripulante(void *dado)
+void desalocaTripulante(void *dado)
 {
     desalocaData(((Tripulante *)dado)->dataNasc);
     free(dado);

@@ -67,7 +67,7 @@ int getQntdDadosLista(Lista *lista)
     return lista->qtdDados;
 }
 
-void *getDadoNaPosicaoLista(void **vetor, int posicao)
+void *getDadoNaPosicaoLista(Lista *lista, int posicao)
 {
-    return vetor[posicao];
+    return lista->vetor[posicao];
 }

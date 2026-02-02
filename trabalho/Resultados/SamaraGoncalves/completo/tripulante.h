@@ -22,9 +22,9 @@ Tripulante *criaTripulante(char *nome, char *cpf, Data *dataNasc, char *telefone
 
 Tripulante *leTripulante();
 
-void *imprimeTripulante(void *dado);
+void imprimeTripulante(void *dado);
 
-void *desalocaTripulante(void *dado);
+void desalocaTripulante(void *dado);
 
 int getHorasTripulante(void *dado);
 

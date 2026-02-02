@@ -23,12 +23,14 @@ Passageiro *lePassageiro();
 
 void imprimePassageiro(void *dado);
 
-void incrementaReservasConfirmadasPassageiro(void*dado);
+void incrementaReservasConfirmadasPassageiro(void *dado);
 
 void desalocaPassageiro(void *dado);
 
 char *getFidelidadePassageiro(void *dado);
 
 char *getCPFPassageiro(void *dado);
+
+int getIdadePassageiro(void *dado);
 
 #endif

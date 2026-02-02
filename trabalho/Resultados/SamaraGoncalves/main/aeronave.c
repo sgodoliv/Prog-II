@@ -42,7 +42,9 @@ Aeronave *leAeronave()
     return criaAeronave(codAero, modelo, capacidade);
 }
 
-void imprimeAeronave(void *dado);
+void imprimeAeronave(void *dado)
+{
+}
 
 void desalocaAeronave(void *dado)
 {
