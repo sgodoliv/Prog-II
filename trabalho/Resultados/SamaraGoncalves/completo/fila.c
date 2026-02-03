@@ -47,7 +47,7 @@ void insereReservaNaFila(Fila *f, char *cpfPassageiro, char *codigoVoo, void *da
                          func_ptr_desaloca desaloca,
                          func_ptr_processa processa)
 {
-    if (f->qtdRes == f->tamAtual - 1)
+    if (f->qtdRes >= f->tamAtual)
     {
         f->tamAtual += 10;
         f->reservas = (Reserva **)realloc(f->reservas, f->tamAtual * sizeof(Reserva *));

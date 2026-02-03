@@ -5,7 +5,6 @@
 
 // TAD's
 #include "fila.h"
-#include "reserva.h"
 #include "economica.h"
 #include "executiva.h"
 #include "prime.h"
@@ -15,6 +14,7 @@
 #include "passageiro.h"
 #include "tripulante.h"
 #include "lista.h"
+#include "reserva.h"
 
 // define's
 #define ACAO 20
@@ -28,7 +28,7 @@ int processaReservaMain(void *listaPassageiros, void *listaVoos, Reserva *res)
 
     for (i = 0; i < getQntdDadosLista(listaPassageiros); i++)
     {
-        if (!strcmp(getCPFSolicitanteReserva(res), getCPFPassageiro(getDadoNaPosicaoLista(listaPassageiros, 1))))
+        if (comparaCPFReserva(res, getCPFPassageiro(getDadoNaPosicaoLista(listaPassageiros, i))))
         {
             requisitos++;
         }
@@ -42,7 +42,7 @@ int processaReservaMain(void *listaPassageiros, void *listaVoos, Reserva *res)
         }
     }
 
-    if (requisitos == 2)
+    if (requisitos >= 2)
     {
         setStatusReserva(res, "CONFIRMADA");
         return 1;
@@ -55,12 +55,12 @@ void modificaPrecoReserva(void *listaPassageiros, void *listaVoos, Reserva *res)
 {
     int i, nBagagens = 0;
     float preco = 0;
-    Voo *voo;
-    Passageiro *passa;
+    Voo *voo = NULL;
+    Passageiro *passa = NULL;
 
     for (i = 0; i < getQntdDadosLista(listaVoos); i++)
     {
-        if (!strcmp(getCodigoVooReserva(res), getCodVoo(getDadoNaPosicaoLista(listaVoos, i))))
+        if (strcmp(getCodigoVooReserva(res), getCodVoo(getDadoNaPosicaoLista(listaVoos, i))) == 0)
         {
             voo = getDadoNaPosicaoLista(listaVoos, i);
             break;
@@ -69,31 +69,17 @@ void modificaPrecoReserva(void *listaPassageiros, void *listaVoos, Reserva *res)
 
     for (i = 0; i < getQntdDadosLista(listaPassageiros); i++)
     {
-        if (!strcmp(getCPFSolicitanteReserva(res), getCPFPassageiro(getDadoNaPosicaoLista(listaPassageiros, 1))))
+        /* use index i (not constant 1) and check bounds via getDadoNaPosicaoLista */
+        if (getDadoNaPosicaoLista(listaPassageiros, i) == NULL)
+            continue;
+        if (!strcmp(getCPFSolicitanteReserva(res), getCPFPassageiro(getDadoNaPosicaoLista(listaPassageiros, i))))
         {
-            passa = getDadoNaPosicaoLista(listaPassageiros, 1);
+            passa = getDadoNaPosicaoLista(listaPassageiros, i);
             break;
         }
     }
 
     preco = getPrecoVoo(voo);
-
-    if (getTipoReserva(res) == 'X')
-    {
-        nBagagens = getNumBagagensEconomica(res);
-    }
-    else if (getTipoReserva(res) == 'X')
-    {
-        nBagagens = getNumBagagensExecutiva(res);
-        preco += (preco * 30) / 100;
-    }
-    else if (getTipoReserva(res) == 'P')
-    {
-        nBagagens = getNumBagagensPrime(res);
-        preco += (preco * 70) / 100;
-    }
-
-    preco += nBagagens * 50;
 
     if (!strcmp(getFidelidadePassageiro(passa), "PRATA"))
     {
@@ -103,6 +89,23 @@ void modificaPrecoReserva(void *listaPassageiros, void *listaVoos, Reserva *res)
     {
         preco -= (preco * 5) / 100;
     }
+
+    if (getTipoReserva(res) == 'E')
+    {
+        nBagagens = getNumBagagensEconomica(getDadoReserva(res));
+    }
+    else if (getTipoReserva(res) == 'X')
+    {
+        nBagagens = getNumBagagensExecutiva(getDadoReserva(res));
+        preco += (preco * 30) / 100;
+    }
+    else if (getTipoReserva(res) == 'P')
+    {
+        nBagagens = getNumBagagensPrime(getDadoReserva(res));
+        preco += (preco * 70) / 100;
+    }
+
+    preco += nBagagens * 50;
 
     setPrecoReserva(res, preco);
 }
@@ -349,9 +352,103 @@ int main()
             }
             else if (!strcmp(acao, "RANKING PASSAGEIROS")) // imprime todos os passageiros na ordem de mais reservas confirmadas (verificar empate)
             {
+                int qtd = getQntdDadosLista(listaPassageiros);
+                Passageiro *ranking[qtd];
+                Passageiro *aux;
+                int id_max, cont_j, cont_max;
+
+                for (i = 0; i < qtd; i++)
+                {
+                    ranking[i] = getDadoNaPosicaoLista(listaPassageiros, i);
+                }
+
+                for (i = 0; i < qtd; i++)
+                {
+                    id_max = i;
+                    for (j = i + 1; j < qtd; j++)
+                    {
+                        cont_j = getQntdResConfirmadasPassageiro(ranking[j]);
+                        cont_max = getQntdResConfirmadasPassageiro(ranking[id_max]);
+
+                        if (cont_j > cont_max)
+                        {
+                            id_max = j;
+                        }
+                        else if (cont_j == cont_max)
+                        {
+                            if (strcmp(getNomePassageiro(ranking[j]), getNomePassageiro(ranking[id_max])) < 0)
+                            {
+                                id_max = j;
+                            }
+                        }
+                    }
+
+                    if (id_max != i)
+                    {
+                        aux = ranking[i];
+                        ranking[i] = ranking[id_max];
+                        ranking[id_max] = aux;
+                    }
+                }
+
+                printf("================================\n");
+                printf("===== Ranking Passageiros =====\n");
+                printf("================================\n");
+                for (i = 0; i < qtd; i++)
+                {
+                    imprimePassageiro(ranking[i]);
+                }
+                printf("================================\n");
             }
             else if (!strcmp(acao, "RANKING TRIPULANTES")) // imprime todos os tripulantes na ordem de mais horas trabalhadas (verificar empate)
             {
+
+                int qtd = getQntdDadosLista(listaTripulantes);
+                Tripulante *ranking[qtd];
+                Tripulante *aux;
+                for (i = 0; i < qtd; i++)
+                {
+                    ranking[i] = getDadoNaPosicaoLista(listaTripulantes, i);
+                }
+
+                int cont_j = 0, cont_max = 0;
+                for (i = 0; i < qtd; i++)
+                {
+                    int id_max = i;
+                    for (j = i + 1; j < qtd; j++)
+                    {
+                        cont_j = getHorasTripulante(ranking[j]);
+                        cont_max = getHorasTripulante(ranking[id_max]);
+
+                        if (cont_j > cont_max)
+                        {
+                            id_max = j;
+                        }
+                        else if (cont_j == cont_max)
+                        {
+                            if (strcmp(getNomeTripulante(ranking[j]), getNomeTripulante(ranking[id_max])) < 0)
+                            {
+                                id_max = j;
+                            }
+                        }
+                    }
+
+                    if (id_max != i)
+                    {
+                        aux = ranking[i];
+                        ranking[i] = ranking[id_max];
+                        ranking[id_max] = aux;
+                    }
+                }
+
+                printf("================================\n");
+                printf("===== Ranking Tripulantes =====\n");
+                printf("================================\n");
+                for (i = 0; i < qtd; i++)
+                {
+                    imprimeTripulante(ranking[i]);
+                }
+                printf("================================\n");
             }
             else if (!strcmp(acao, "RELATORIO")) // imprime relatorio
             {
@@ -362,11 +459,6 @@ int main()
                 }
 
                 mediaIdade = somaIdade / getQntdDadosLista(listaPassageiros);
-
-                if (mediaIdade - (int)mediaIdade >= 0.5)
-                {
-                    mediaIdade++;
-                }
 
                 for (i = 0; i < getQntdDadosLista(listaTripulantes); i++)
                 {

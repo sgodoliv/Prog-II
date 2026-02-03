@@ -1,0 +1,24 @@
+================================
+===== Banco de Passageiros =====
+================================
+- Nome: JOAO TESTE
+- CPF: 333.333.333-33
+- Data de Nascimento: 1/1/1990
+- Telefone: (27)99999-0000
+- Genero: MASCULINO
+- Classe: BRONZE
+- Reservas Confirmadas: 0
+======================
+================================
+=============================
+========= RELATORIO =========
+=============================
+- Aeronaves: 0
+- Voos: 0
+- Reservas: 1
+- Reservas confirmadas: 0
+- Passageiros: 1
+- Media de idade passageiros: 35
+- Tripulantes: 0
+- Media de horas trabalhadas: 0
+=============================

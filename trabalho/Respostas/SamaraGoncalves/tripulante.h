@@ -30,4 +30,6 @@ int getHorasTripulante(void *dado);
 
 char *getCPFTripulante(void *dado);
 
+char *getNomeTripulante(void *dado);
+
 #endif

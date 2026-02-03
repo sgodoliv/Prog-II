@@ -103,6 +103,16 @@ char *getCPFPassageiro(void *dado)
     return ((Passageiro *)dado)->cpf;
 }
 
+char *getNomePassageiro(void *dado)
+{
+    return ((Passageiro *)dado)->nome;
+}
+
+int getQntdResConfirmadasPassageiro(void *dado)
+{
+    return ((Passageiro *)dado)->reservasConf;
+}
+
 int getIdadePassageiro(void *dado)
 {
     return calculaDiferencaAnos(((Passageiro *)dado)->dataNasc);

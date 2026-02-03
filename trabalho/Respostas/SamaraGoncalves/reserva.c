@@ -48,6 +48,7 @@ Reserva *criaReserva(char *cpfPassageiro, char *codigoVoo, void *dado, func_ptr_
     res->imprime = imprime;
     res->desaloca = desaloca;
     res->processa = processa;
+    res->preco = 0;
     setStatusReserva(res, "SOLICITADA");
 
     return res;
@@ -59,7 +60,7 @@ Reserva *criaReserva(char *cpfPassageiro, char *codigoVoo, void *dado, func_ptr_
  * @param cpf CPF a ser comparado
  * @return 1 se os CPFs forem iguais, 0 caso contrário
  */
-int comparaCPFSolicitanteReserva(Reserva *r, char *cpf)
+int comparaCPFReserva(Reserva *r, char *cpf)
 {
     if (!strcmp(r->cpf, cpf))
     {

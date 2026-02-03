@@ -58,7 +58,7 @@ Reserva *criaReserva(char *cpfPassageiro, char *codigoVoo, void *dado, func_ptr_
  * @param cpf CPF a ser comparado
  * @return 1 se os CPFs forem iguais, 0 caso contrário
  */
-int comparaCPFSolicitanteReserva(Reserva *r, char *cpf);
+int comparaCPFReserva(Reserva *r, char *cpf);
 
 /**
  * @brief Processa uma reserva, verificando se os requisitos são atendidos e atualizando o status da reserva para CONFIRMADA ou CANCELADA

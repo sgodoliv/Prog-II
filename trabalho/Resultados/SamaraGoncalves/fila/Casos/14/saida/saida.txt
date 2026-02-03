@@ -1,0 +1,36 @@
+================================
+===== Ranking Passageiros =====
+================================
+- Nome: ANA ALFA
+- CPF: 444.444.444-44
+- Data de Nascimento: 1/1/1990
+- Telefone: (11)99999-1111
+- Genero: FEMININO
+- Classe: BRONZE
+- Reservas Confirmadas: 1
+======================
+- Nome: BETO BETA
+- CPF: 555.555.555-55
+- Data de Nascimento: 1/1/1990
+- Telefone: (11)99999-2222
+- Genero: MASCULINO
+- Classe: BRONZE
+- Reservas Confirmadas: 1
+======================
+- Nome: ARMINDO CRUZ
+- CPF: 666.333.333-33
+- Data de Nascimento: 1/1/1990
+- Telefone: (11)99999-1111
+- Genero: MASCULINO
+- Classe: OURO
+- Reservas Confirmadas: 0
+======================
+- Nome: CARLOS JOSE
+- CPF: 333.333.333-33
+- Data de Nascimento: 1/1/1990
+- Telefone: (11)99999-1111
+- Genero: MASCULINO
+- Classe: OURO
+- Reservas Confirmadas: 0
+======================
+================================

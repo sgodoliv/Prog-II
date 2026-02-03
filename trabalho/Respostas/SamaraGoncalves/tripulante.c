@@ -106,3 +106,8 @@ char *getCPFTripulante(void *dado)
 {
     return ((Tripulante *)dado)->cpf;
 }
+
+char *getNomeTripulante(void *dado)
+{
+    return ((Tripulante *)dado)->nome;
+}

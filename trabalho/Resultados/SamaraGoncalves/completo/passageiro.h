@@ -31,6 +31,10 @@ char *getFidelidadePassageiro(void *dado);
 
 char *getCPFPassageiro(void *dado);
 
+char *getNomePassageiro(void *dado);
+
+int getQntdResConfirmadasPassageiro(void* dado);
+
 int getIdadePassageiro(void *dado);
 
 #endif

@@ -23,13 +23,14 @@ Lista *criaLista(func_ptr_imprime imprime, func_ptr_desaloca desaloca)
     lista->tamLista = TAM_LISTA;
     lista->desaloca = desaloca;
     lista->imprime = imprime;
+    lista->qtdDados = 0;
 
     return lista;
 }
 
 void insereDadoNaLista(Lista *lista, void *dado)
 {
-    if (lista->qtdDados == lista->tamLista - 1)
+    if (lista->qtdDados >= lista->tamLista)
     {
         lista->tamLista += 10;
         lista->vetor = realloc(lista->vetor, lista->tamLista * sizeof(void *));
