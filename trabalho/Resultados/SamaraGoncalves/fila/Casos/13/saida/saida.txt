@@ -1,24 +1,657 @@
 ================================
-===== Banco de Passageiros =====
+===== Ranking Passageiros =====
 ================================
-- Nome: JOAO TESTE
-- CPF: 333.333.333-33
-- Data de Nascimento: 1/1/1990
-- Telefone: (27)99999-0000
+- Nome: AHRI SOUZA
+- CPF: 534.624.751-34
+- Data de Nascimento: 23/9/1995
+- Telefone: (83)91638-2200
+- Genero: OUTROS
+- Classe: OURO
+- Reservas Confirmadas: 3
+======================
+- Nome: DARIUS FARIA
+- CPF: 064.746.872-74
+- Data de Nascimento: 13/7/1959
+- Telefone: (18)99489-9883
 - Genero: MASCULINO
+- Classe: BRONZE
+- Reservas Confirmadas: 3
+======================
+- Nome: SYNDRA ANDRADE
+- CPF: 046.537.556-12
+- Data de Nascimento: 20/8/2014
+- Telefone: (64)94133-2341
+- Genero: FEMININO
+- Classe: OURO
+- Reservas Confirmadas: 3
+======================
+- Nome: EKKO MENDES
+- CPF: 546.688.937-73
+- Data de Nascimento: 6/2/1979
+- Telefone: (73)90475-7371
+- Genero: FEMININO
+- Classe: BRONZE
+- Reservas Confirmadas: 2
+======================
+- Nome: JINX RIBEIRO
+- CPF: 143.455.812-65
+- Data de Nascimento: 13/5/1974
+- Telefone: (99)92503-4505
+- Genero: MASCULINO
+- Classe: PRATA
+- Reservas Confirmadas: 2
+======================
+- Nome: SAKURA BARBOSA
+- CPF: 106.513.338-30
+- Data de Nascimento: 6/11/1977
+- Telefone: (34)94563-8579
+- Genero: MASCULINO
+- Classe: OURO
+- Reservas Confirmadas: 2
+======================
+- Nome: VEGETA GOMES
+- CPF: 619.399.091-71
+- Data de Nascimento: 12/5/1992
+- Telefone: (83)98565-6183
+- Genero: FEMININO
+- Classe: OURO
+- Reservas Confirmadas: 2
+======================
+- Nome: VEGETA SILVA
+- CPF: 781.080.132-59
+- Data de Nascimento: 9/3/1983
+- Telefone: (38)96570-1960
+- Genero: MASCULINO
+- Classe: PRATA
+- Reservas Confirmadas: 2
+======================
+- Nome: ARMIN GOMES
+- CPF: 627.298.069-89
+- Data de Nascimento: 7/6/1942
+- Telefone: (21)97022-3223
+- Genero: FEMININO
+- Classe: OURO
+- Reservas Confirmadas: 1
+======================
+- Nome: GANDALF ALMEIDA
+- CPF: 997.376.311-45
+- Data de Nascimento: 14/10/1971
+- Telefone: (65)96735-8651
+- Genero: OUTROS
+- Classe: OURO
+- Reservas Confirmadas: 1
+======================
+- Nome: INDIANA LIMA
+- CPF: 658.760.366-17
+- Data de Nascimento: 25/5/2002
+- Telefone: (13)99432-7232
+- Genero: FEMININO
+- Classe: OURO
+- Reservas Confirmadas: 1
+======================
+- Nome: KRATOS MENEZES
+- CPF: 805.310.033-37
+- Data de Nascimento: 28/9/1995
+- Telefone: (30)93908-3068
+- Genero: FEMININO
+- Classe: BRONZE
+- Reservas Confirmadas: 1
+======================
+- Nome: KRATOS RODRIGUES
+- CPF: 868.727.743-12
+- Data de Nascimento: 16/11/1964
+- Telefone: (77)97939-4919
+- Genero: FEMININO
+- Classe: PRATA
+- Reservas Confirmadas: 1
+======================
+- Nome: LOKI DIAS
+- CPF: 193.745.299-98
+- Data de Nascimento: 11/4/1950
+- Telefone: (31)95096-2771
+- Genero: OUTROS
+- Classe: OURO
+- Reservas Confirmadas: 1
+======================
+- Nome: SAKURA CUNHA
+- CPF: 842.513.542-73
+- Data de Nascimento: 25/9/1988
+- Telefone: (49)98666-1128
+- Genero: OUTROS
+- Classe: BRONZE
+- Reservas Confirmadas: 1
+======================
+- Nome: ZED MENDES
+- CPF: 010.310.518-21
+- Data de Nascimento: 7/1/2000
+- Telefone: (73)93510-9834
+- Genero: MASCULINO
+- Classe: BRONZE
+- Reservas Confirmadas: 1
+======================
+- Nome: ZENITSU ARAUJO
+- CPF: 500.978.820-97
+- Data de Nascimento: 17/5/2016
+- Telefone: (34)91122-2113
+- Genero: OUTROS
+- Classe: OURO
+- Reservas Confirmadas: 1
+======================
+- Nome: EKKO ARAUJO
+- CPF: 346.578.713-74
+- Data de Nascimento: 1/5/1970
+- Telefone: (13)99638-4770
+- Genero: OUTROS
+- Classe: OURO
+- Reservas Confirmadas: 0
+======================
+- Nome: MARIO SOUZA
+- CPF: 287.083.172-24
+- Data de Nascimento: 22/11/1999
+- Telefone: (78)99157-6198
+- Genero: FEMININO
 - Classe: BRONZE
 - Reservas Confirmadas: 0
 ======================
+- Nome: NEZUKO CARVALHO
+- CPF: 379.176.936-78
+- Data de Nascimento: 20/11/1961
+- Telefone: (29)90090-2746
+- Genero: FEMININO
+- Classe: OURO
+- Reservas Confirmadas: 0
+======================
+================================
+================================
+===== Ranking Tripulantes =====
+================================
+- Nome: EKKO CUNHA
+- CPF: 327.648.350-51
+- Data de Nascimento: 17/11/1942
+- Telefone: (51)96572-5386
+- Genero: MASCULINO
+- Cargo: PILOTO
+- Horas Trabalhadas: 117
+- Salario: 19585.00
+======================
+- Nome: VI COSTA
+- CPF: 016.400.524-29
+- Data de Nascimento: 22/8/1979
+- Telefone: (81)97007-1158
+- Genero: MASCULINO
+- Cargo: PILOTO
+- Horas Trabalhadas: 114
+- Salario: 23643.00
+======================
+- Nome: SASUKE MENEZES
+- CPF: 018.451.462-20
+- Data de Nascimento: 12/10/2004
+- Telefone: (44)98201-3927
+- Genero: OUTROS
+- Cargo: PILOTO
+- Horas Trabalhadas: 112
+- Salario: 21489.00
+======================
+- Nome: SETT ALMEIDA
+- CPF: 299.468.044-09
+- Data de Nascimento: 12/1/1992
+- Telefone: (88)95279-8618
+- Genero: FEMININO
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 87
+- Salario: 8002.00
+======================
+- Nome: STEVE FARIA
+- CPF: 951.484.656-70
+- Data de Nascimento: 26/9/1989
+- Telefone: (27)93143-7888
+- Genero: OUTROS
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 87
+- Salario: 25514.00
+======================
+- Nome: GAREN FARIA
+- CPF: 280.598.262-20
+- Data de Nascimento: 17/9/1972
+- Telefone: (16)95862-4441
+- Genero: OUTROS
+- Cargo: PILOTO
+- Horas Trabalhadas: 86
+- Salario: 4368.00
+======================
+- Nome: LIGHT VIANA
+- CPF: 816.934.060-80
+- Data de Nascimento: 21/4/1988
+- Telefone: (98)93228-6967
+- Genero: FEMININO
+- Cargo: PILOTO
+- Horas Trabalhadas: 86
+- Salario: 11819.00
+======================
+- Nome: HARRY ALMEIDA
+- CPF: 104.332.181-00
+- Data de Nascimento: 7/11/1942
+- Telefone: (14)91535-4582
+- Genero: MASCULINO
+- Cargo: PILOTO
+- Horas Trabalhadas: 72
+- Salario: 7515.00
+======================
+- Nome: HERMIONE ARAUJO
+- CPF: 287.101.226-13
+- Data de Nascimento: 9/7/1974
+- Telefone: (59)99763-8668
+- Genero: OUTROS
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 71
+- Salario: 29206.00
+======================
+- Nome: VI MARTINS
+- CPF: 341.316.475-91
+- Data de Nascimento: 15/11/1971
+- Telefone: (37)94374-2169
+- Genero: OUTROS
+- Cargo: PILOTO
+- Horas Trabalhadas: 69
+- Salario: 24892.00
+======================
+- Nome: SORAKA CASTRO
+- CPF: 868.501.429-84
+- Data de Nascimento: 22/9/1949
+- Telefone: (87)97119-6663
+- Genero: OUTROS
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 56
+- Salario: 20864.00
+======================
+- Nome: ASHE PIRES
+- CPF: 586.923.226-01
+- Data de Nascimento: 20/10/1969
+- Telefone: (63)94065-5371
+- Genero: MASCULINO
+- Cargo: PILOTO
+- Horas Trabalhadas: 49
+- Salario: 29579.00
+======================
+- Nome: LOKI OLIVEIRA
+- CPF: 537.672.423-97
+- Data de Nascimento: 9/5/1988
+- Telefone: (44)99577-8019
+- Genero: OUTROS
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 47
+- Salario: 8186.00
+======================
+- Nome: ASHE GOMES
+- CPF: 073.375.433-36
+- Data de Nascimento: 29/4/1957
+- Telefone: (62)95378-5564
+- Genero: MASCULINO
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 45
+- Salario: 22020.00
+======================
+- Nome: TEEMO FERREIRA
+- CPF: 412.411.824-42
+- Data de Nascimento: 23/11/1958
+- Telefone: (54)93335-5325
+- Genero: OUTROS
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 33
+- Salario: 28725.00
+======================
+- Nome: AHRI FERREIRA
+- CPF: 489.325.288-70
+- Data de Nascimento: 29/1/1969
+- Telefone: (73)90319-2832
+- Genero: FEMININO
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 31
+- Salario: 2898.00
+======================
+- Nome: GANDALF SILVA
+- CPF: 391.171.822-55
+- Data de Nascimento: 28/4/1989
+- Telefone: (32)94342-9645
+- Genero: OUTROS
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 28
+- Salario: 18671.00
+======================
+- Nome: KAYLE MENDES
+- CPF: 863.794.026-91
+- Data de Nascimento: 12/12/1953
+- Telefone: (38)95514-2674
+- Genero: MASCULINO
+- Cargo: COMISSARIO
+- Horas Trabalhadas: 13
+- Salario: 12763.00
+======================
+- Nome: MIKASA FARIA
+- CPF: 594.078.161-68
+- Data de Nascimento: 25/5/1996
+- Telefone: (90)95925-4150
+- Genero: OUTROS
+- Cargo: PILOTO
+- Horas Trabalhadas: 6
+- Salario: 22668.00
+======================
+- Nome: LUIGI ANDRADE
+- CPF: 872.148.951-37
+- Data de Nascimento: 26/1/1961
+- Telefone: (97)95085-4680
+- Genero: MASCULINO
+- Cargo: PILOTO
+- Horas Trabalhadas: 4
+- Salario: 2514.00
+======================
+================================
+================================
+===== Consulta Reservas ========
+================================
+- ID: RES-1
+- Passageiro: 046.537.556-12
+- Status: CONFIRMADA
+- Codigo do Voo: HY7713
+- Preco: 1339.34
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 1
+- Refeicao Especial: SIM
+- Acesso ao Lounge: NAO
+===============================
+- ID: RES-2
+- Passageiro: 781.080.132-59
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 1610.16
+- Tipo: ECONOMICA
+- Numero de Bagagens: 1
+- Assento Especial: NAO
+===============================
+- ID: RES-3
+- Passageiro: 546.688.937-73
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2169.60
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 2
+- Refeicao Especial: SIM
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-4
+- Passageiro: 534.624.751-34
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 1562.40
+- Tipo: ECONOMICA
+- Numero de Bagagens: 1
+- Assento Especial: NAO
+===============================
+- ID: RES-5
+- Passageiro: 546.688.937-73
+- Status: CONFIRMADA
+- Codigo do Voo: YP7716
+- Preco: 3798.20
+- Tipo: PRIME
+- Numero de Bagagens: 3
+- Refeicao: BASICA
+- Motorista: SIM
+===============================
+- ID: RES-6
+- Passageiro: 781.080.132-59
+- Status: CONFIRMADA
+- Codigo do Voo: TJ1747
+- Preco: 504.82
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 1
+- Refeicao Especial: SIM
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-7
+- Passageiro: 046.537.556-12
+- Status: CONFIRMADA
+- Codigo do Voo: VS6146
+- Preco: 2821.21
+- Tipo: PRIME
+- Numero de Bagagens: 3
+- Refeicao: BASICA
+- Motorista: NAO
+===============================
+- ID: RES-8
+- Passageiro: 658.760.366-17
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2116.12
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 3
+- Refeicao Especial: NAO
+- Acesso ao Lounge: NAO
+===============================
+- ID: RES-9
+- Passageiro: 805.310.033-37
+- Status: CONFIRMADA
+- Codigo do Voo: TJ1747
+- Preco: 507.00
+- Tipo: ECONOMICA
+- Numero de Bagagens: 3
+- Assento Especial: SIM
+===============================
+- ID: RES-10
+- Passageiro: 500.978.820-97
+- Status: CONFIRMADA
+- Codigo do Voo: PG5913
+- Preco: 571.14
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 3
+- Refeicao Especial: SIM
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-11
+- Passageiro: 619.399.091-71
+- Status: CONFIRMADA
+- Codigo do Voo: HY7713
+- Preco: 1736.06
+- Tipo: PRIME
+- Numero de Bagagens: 1
+- Refeicao: BASICA
+- Motorista: SIM
+===============================
+- ID: RES-12
+- Passageiro: 143.455.812-65
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2802.27
+- Tipo: PRIME
+- Numero de Bagagens: 3
+- Refeicao: COMPLETA
+- Motorista: NAO
+===============================
+- ID: RES-13
+- Passageiro: 010.310.518-21
+- Status: CONFIRMADA
+- Codigo do Voo: PG5913
+- Preco: 593.30
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 3
+- Refeicao Especial: NAO
+- Acesso ao Lounge: NAO
+===============================
+- ID: RES-14
+- Passageiro: 997.376.311-45
+- Status: CONFIRMADA
+- Codigo do Voo: PG5913
+- Preco: 571.14
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 3
+- Refeicao Especial: SIM
+- Acesso ao Lounge: NAO
+===============================
+- ID: RES-15
+- Passageiro: 106.513.338-30
+- Status: CONFIRMADA
+- Codigo do Voo: DX8879
+- Preco: 2475.60
+- Tipo: ECONOMICA
+- Numero de Bagagens: 3
+- Assento Especial: SIM
+===============================
+- ID: RES-16
+- Passageiro: 534.624.751-34
+- Status: CONFIRMADA
+- Codigo do Voo: HY7713
+- Preco: 1041.80
+- Tipo: ECONOMICA
+- Numero de Bagagens: 1
+- Assento Especial: SIM
+===============================
+- ID: RES-17
+- Passageiro: 842.513.542-73
+- Status: CONFIRMADA
+- Codigo do Voo: TJ1747
+- Preco: 756.90
+- Tipo: PRIME
+- Numero de Bagagens: 3
+- Refeicao: COMPLETA
+- Motorista: NAO
+===============================
+- ID: RES-18
+- Passageiro: 106.513.338-30
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2671.08
+- Tipo: PRIME
+- Numero de Bagagens: 2
+- Refeicao: COMPLETA
+- Motorista: NAO
+===============================
+- ID: RES-19
+- Passageiro: 627.298.069-89
+- Status: CONFIRMADA
+- Codigo do Voo: DX8879
+- Preco: 3123.28
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 2
+- Refeicao Especial: SIM
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-20
+- Passageiro: 143.455.812-65
+- Status: CONFIRMADA
+- Codigo do Voo: WP7442
+- Preco: 2688.96
+- Tipo: PRIME
+- Numero de Bagagens: 2
+- Refeicao: BASICA
+- Motorista: SIM
+===============================
+- ID: RES-21
+- Passageiro: 619.399.091-71
+- Status: CONFIRMADA
+- Codigo do Voo: TJ1747
+- Preco: 626.55
+- Tipo: PRIME
+- Numero de Bagagens: 1
+- Refeicao: COMPLETA
+- Motorista: SIM
+===============================
+- ID: RES-22
+- Passageiro: 064.746.872-74
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2856.40
+- Tipo: PRIME
+- Numero de Bagagens: 3
+- Refeicao: COMPLETA
+- Motorista: NAO
+===============================
+- ID: RES-23
+- Passageiro: 064.746.872-74
+- Status: CONFIRMADA
+- Codigo do Voo: TJ1747
+- Preco: 614.10
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 3
+- Refeicao Especial: NAO
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-24
+- Passageiro: 546.688.937-89
+- Status: CANCELADA
+- Codigo do Voo: WP7442
+- Preco: 0.00
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 2
+- Refeicao Especial: NAO
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-25
+- Passageiro: 064.746.872-74
+- Status: CONFIRMADA
+- Codigo do Voo: WP7442
+- Preco: 2170.20
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 3
+- Refeicao Especial: NAO
+- Acesso ao Lounge: NAO
+===============================
+- ID: RES-26
+- Passageiro: 868.727.743-12
+- Status: CONFIRMADA
+- Codigo do Voo: DX8879
+- Preco: 2499.04
+- Tipo: ECONOMICA
+- Numero de Bagagens: 2
+- Assento Especial: SIM
+===============================
+- ID: RES-27
+- Passageiro: 379.176.936-78
+- Status: CANCELADA
+- Codigo do Voo: QG1502
+- Preco: 0.00
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 1
+- Refeicao Especial: NAO
+- Acesso ao Lounge: SIM
+===============================
+- ID: RES-28
+- Passageiro: 046.537.556-12
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2016.12
+- Tipo: EXECUTIVA
+- Numero de Bagagens: 1
+- Refeicao Especial: SIM
+- Acesso ao Lounge: NAO
+===============================
+- ID: RES-29
+- Passageiro: 193.745.299-98
+- Status: CONFIRMADA
+- Codigo do Voo: LW7534
+- Preco: 2671.08
+- Tipo: PRIME
+- Numero de Bagagens: 2
+- Refeicao: BASICA
+- Motorista: SIM
+===============================
+- ID: RES-30
+- Passageiro: 534.624.751-34
+- Status: CONFIRMADA
+- Codigo do Voo: DX8879
+- Preco: 2425.60
+- Tipo: ECONOMICA
+- Numero de Bagagens: 2
+- Assento Especial: NAO
+===============================
 ================================
 =============================
 ========= RELATORIO =========
 =============================
-- Aeronaves: 0
-- Voos: 0
-- Reservas: 1
-- Reservas confirmadas: 0
-- Passageiros: 1
-- Media de idade passageiros: 35
-- Tripulantes: 0
-- Media de horas trabalhadas: 0
+- Aeronaves: 10
+- Voos: 9
+- Reservas: 30
+- Reservas confirmadas: 28
+- Passageiros: 20
+- Media de idade passageiros: 43
+- Tripulantes: 20
+- Media de horas trabalhadas: 60
 =============================

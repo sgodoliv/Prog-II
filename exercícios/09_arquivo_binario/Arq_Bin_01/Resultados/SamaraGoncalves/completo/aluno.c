@@ -87,35 +87,35 @@ void SalvaAlunosBinario(Aluno **alunos, char *fileName, int numeroAlunos)
     }
 
     // Salva a quantidade de alunos
-    bytes += fwrite(&numeroAlunos, sizeof(int), 1, file);
+    bytes = fwrite(&numeroAlunos, sizeof(int), 1, file) * sizeof(int);
 
     for (int i = 0; i < numeroAlunos; i++)
     {
-        int tam;
+        int tam = 0;
 
         // nome
-        tam = strlen(alunos[i]->nome) + 1;
-        bytes += fwrite(&tam, sizeof(int), 1, file) * sizeof(int); 
+        tam = strlen(alunos[i]->nome);
+        bytes += fwrite(&tam, sizeof(int), 1, file) * sizeof(int);
         bytes += fwrite(alunos[i]->nome, sizeof(char), tam, file) * sizeof(char);
 
         // data de nascimento
-        tam = strlen(alunos[i]->dtNasc) + 1;
+        tam = strlen(alunos[i]->dtNasc);
         bytes += fwrite(&tam, sizeof(int), 1, file) * sizeof(int);
         bytes += fwrite(alunos[i]->dtNasc, sizeof(char), tam, file) * sizeof(char);
 
         // curso
-        tam = strlen(alunos[i]->curso) + 1;
+        tam = strlen(alunos[i]->curso);
         bytes += fwrite(&tam, sizeof(int), 1, file) * sizeof(int);
         bytes += fwrite(alunos[i]->curso, sizeof(char), tam, file) * sizeof(char);
 
         // período de ingresso
-        tam = strlen(alunos[i]->periodo) + 1;
+        tam = strlen(alunos[i]->periodo);
         bytes += fwrite(&tam, sizeof(int), 1, file) * sizeof(int);
         bytes += fwrite(alunos[i]->periodo, sizeof(char), tam, file) * sizeof(char);
 
         // dados simples
         bytes += fwrite(&alunos[i]->conclusao, sizeof(int), 1, file) * sizeof(int);
-        bytes += fwrite(&alunos[i]->cra, sizeof(float), 1, file)* sizeof(float);
+        bytes += fwrite(&alunos[i]->cra, sizeof(float), 1, file) * sizeof(float);
     }
 
     printf("Numero de bytes salvos: %d\n", bytes);

@@ -1,15 +1,15 @@
-==98547== Memcheck, a memory error detector
-==98547== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
-==98547== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==98547== Command: Resultados/SamaraGoncalves/main/prog Resultados/SamaraGoncalves/main/Casos/13
-==98547== Parent PID: 98546
-==98547== 
-==98547== 
-==98547== HEAP SUMMARY:
-==98547==     in use at exit: 0 bytes in 0 blocks
-==98547==   total heap usage: 16 allocs, 16 frees, 8,972 bytes allocated
-==98547== 
-==98547== All heap blocks were freed -- no leaks are possible
-==98547== 
-==98547== For lists of detected and suppressed errors, rerun with: -s
-==98547== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==24159== Memcheck, a memory error detector
+==24159== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==24159== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==24159== Command: Resultados/SamaraGoncalves/main/prog Resultados/SamaraGoncalves/main/Casos/13
+==24159== Parent PID: 24158
+==24159== 
+==24159== 
+==24159== HEAP SUMMARY:
+==24159==     in use at exit: 0 bytes in 0 blocks
+==24159==   total heap usage: 213 allocs, 213 frees, 26,228 bytes allocated
+==24159== 
+==24159== All heap blocks were freed -- no leaks are possible
+==24159== 
+==24159== For lists of detected and suppressed errors, rerun with: -s
+==24159== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

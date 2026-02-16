@@ -1,8 +1,8 @@
 =============================
 ========= RELATORIO =========
 =============================
-- Aeronaves: 1
-- Voos: 2
+- Aeronaves: 4
+- Voos: 16
 - Reservas: 0
 - Reservas confirmadas: 0
 - Passageiros: 0

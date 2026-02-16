@@ -42,7 +42,7 @@ int processaReservaMain(void *listaPassageiros, void *listaVoos, Reserva *res)
         }
     }
 
-    if (requisitos >= 2)
+    if (requisitos == 2)
     {
         setStatusReserva(res, "CONFIRMADA");
         return 1;
@@ -318,9 +318,9 @@ int main()
                         modificaPrecoReserva(listaPassageiros, listaVoos, getReservaNaPosicaoFila(fila, i));
                         for (j = 0; j < getQntdDadosLista(listaPassageiros); j++)
                         {
-                            if (!strcmp(getCPFSolicitanteReserva(getReservaNaPosicaoFila(fila, i)), getCPFPassageiro(getDadoNaPosicaoLista(listaPassageiros, 1))))
+                            if (!strcmp(getCPFSolicitanteReserva(getReservaNaPosicaoFila(fila, i)), getCPFPassageiro(getDadoNaPosicaoLista(listaPassageiros, j))))
                             {
-                                incrementaReservasConfirmadasPassageiro(getDadoNaPosicaoLista(listaPassageiros, 1));
+                                incrementaReservasConfirmadasPassageiro(getDadoNaPosicaoLista(listaPassageiros, j));
                             }
                         }
                     }
