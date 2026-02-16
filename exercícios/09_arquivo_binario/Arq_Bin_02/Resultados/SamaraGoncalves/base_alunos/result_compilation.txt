@@ -1,0 +1,4 @@
+base_alunos.c: In function ‘CriarBaseAlunos’:
+base_alunos.c:24:9: warning: unused variable ‘qtdAlunos’ [-Wunused-variable]
+   24 |     int qtdAlunos;
+      |         ^~~~~~~~~
