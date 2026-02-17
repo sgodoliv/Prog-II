@@ -1,0 +1,7 @@
+relatorio.c: In function ‘ImprimeRelatorio’:
+relatorio.c:57:12: warning: ‘return’ with a value, in function returning void [-Wreturn-type]
+   57 |     return 0;
+      |            ^
+relatorio.c:14:6: note: declared here
+   14 | void ImprimeRelatorio(Vector *alunos)
+      |      ^~~~~~~~~~~~~~~~
